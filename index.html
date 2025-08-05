@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metal Dishcloths (Double Layer) - Solusi Cerdas Membersihkan Peralatan Dapur | FASHION.ID</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'alice-blue': '#F0F8FF',
+                        'powder-blue': '#B0E0E6',
+                        'light-gray': '#D3D3D3',
+                        'slate-gray': '#708090',
+                        'navy-soft': '#2C3E50',
+                    },
+                    fontFamily: {
+                        'heading': ['Poppins', 'sans-serif'],
+                        'body': ['Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #F0F8FF 0%, #B0E0E6 100%);
+            color: #2C3E50;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        
+        .hero-section {
+            background: linear-gradient(120deg, rgba(176, 224, 230, 0.95) 0%, rgba(112, 128, 144, 0.85) 100%), url('https://down-id.img.susercontent.com/file/id-11134207-7rasc-m0ec1pmguyhs5e.webp');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        
+        .testimonial-card {
+            transition: all 0.4s ease;
+            transform: translateY(0);
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .pricing-card {
+            transition: all 0.3s ease;
+        }
+        
+        .pricing-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .social-proof-popup {
+            animation: slideIn 0.6s ease forwards, fadeOut 0.6s ease 5s forwards;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; visibility: hidden; }
+        }
+        
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 90%;
+            animation: zoomIn 0.3s ease;
+        }
+        
+        @keyframes zoomIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+        
+        .close-lightbox {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .close-lightbox:hover {
+            transform: rotate(90deg);
+        }
+        
+        .sticky-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 50;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(44, 62, 80, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(44, 62, 80, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(44, 62, 80, 0); }
+        }
+        
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #B0E0E6 0%, #708090 100%);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            color: white;
+            font-size: 30px;
+        }
+        
+        .gallery-item {
+            transition: all 0.3s ease;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .price-badge {
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            background: linear-gradient(135deg, #ff6b6b 0%, #ff3838 100%);
+            color: white;
+            border-radius: 50%;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(255, 56, 56, 0.4);
+            animation: rotate 8s infinite linear;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0); }
+            25% { transform: rotate(5deg); }
+            50% { transform: rotate(0); }
+            75% { transform: rotate(-5deg); }
+            100% { transform: rotate(0); }
+        }
+        
+        .countdown-timer {
+            background: linear-gradient(135deg, #2C3E50 0%, #708090 100%);
+            border-radius: 15px;
+            padding: 15px 20px;
+            display: inline-flex;
+            gap: 15px;
+        }
+        
+        .countdown-box {
+            background: white;
+            border-radius: 10px;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        .countdown-number {
+            font-size: 24px;
+            color: #2C3E50;
+        }
+        
+        .countdown-label {
+            font-size: 12px;
+            color: #708090;
+        }
+        
+        .star-rating {
+            color: #FFD700;
+            font-size: 18px;
+            letter-spacing: 2px;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #B0E0E6 0%, #708090 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            font-weight: bold;
+        }
+        
+        .testimonial-media {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-media:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        
+        .testimonial-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+        
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <!-- Social Proof Popup -->
+    <div id="socialProofPopup" class="fixed top-5 right-5 z-50 w-80 max-w-full hidden">
+        <div class="social-proof-popup glass-card p-4 flex items-center gap-3 shadow-lg">
+            <div class="avatar">
+                <img src="https://ui-avatars.com/api/?name=Customer&background=random" alt="Customer Avatar">
+            </div>
+            <div class="flex-1">
+                <p class="text-sm font-medium" id="socialProofText"></p>
+                <p class="text-xs text-gray-500 mt-1" id="socialProofTime"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="">
+    </div>
+
+    <!-- Sticky CTA Button -->
+    <div class="sticky-cta">
+        <a href="#order-form" class="bg-gradient-to-r from-[#708090] to-[#2C3E50] text-white font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 flex items-center gap-2">
+            <i class="fas fa-shopping-cart"></i> PESAN SEKARANG
+        </a>
+    </div>
+
+    <!-- Header -->
+    <header class="fixed w-full z-40 bg-white bg-opacity-90 backdrop-blur-md py-4 shadow-sm">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold text-[#2C3E50]">FASHION.ID</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#features" class="font-medium hover:text-[#708090] transition">Fitur</a>
+                <a href="#gallery" class="font-medium hover:text-[#708090] transition">Galeri</a>
+                <a href="#testimonials" class="font-medium hover:text-[#708090] transition">Testimoni</a>
+                <a href="#pricing" class="font-medium hover:text-[#708090] transition">Harga</a>
+                <a href="#order-form" class="font-medium hover:text-[#708090] transition">Pesan</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section flex items-center pt-24">
+        <div class="container mx-auto px-4 py-16 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 text-center md:text-left">
+                <div class="inline-block bg-gradient-to-r from-[#B0E0E6] to-[#708090] text-white text-sm font-bold py-1 px-4 rounded-full mb-4">
+                    <i class="fas fa-bolt mr-2"></i> TERLARIS
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">Metal Dishcloths <span class="highlight">(Double Layer)</span></h1>
+                <p class="text-xl text-white mb-8 max-w-2xl">Solusi Revolusioner untuk Membersihkan Peralatan Dapur dengan Mudah, Cepat, dan Efektif!</p>
+                
+                <div class="flex flex-wrap gap-4 mb-8">
+                    <div class="flex items-center gap-2 bg-white bg-opacity-30 backdrop-blur-sm py-2 px-4 rounded-full">
+                        <i class="fas fa-check-circle text-green-500"></i>
+                        <span class="text-white">Tahan Lama</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-white bg-opacity-30 backdrop-blur-sm py-2 px-4 rounded-full">
+                        <i class="fas fa-check-circle text-green-500"></i>
+                        <span class="text-white">Garansi Kepuasan</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-white bg-opacity-30 backdrop-blur-sm py-2 px-4 rounded-full">
+                        <i class="fas fa-check-circle text-green-500"></i>
+                        <span class="text-white">Gratis Ongkir</span>
+                    </div>
+                </div>
+                
+                <a href="#order-form" class="inline-block bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-[#2C3E50] font-bold py-4 px-10 rounded-full text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300">
+                    DAPATKAN DISKON 50% <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+            
+            <div class="md:w-1/2 relative">
+                <div class="glass-card p-6 max-w-md mx-auto">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7rasc-m0ec1pmguyhs5e.webp" alt="Metal Dishcloths" class="w-full h-auto rounded-xl shadow-lg">
+                    <div class="price-badge">
+                        <span>50%</span>
+                        <span>OFF</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-[#F0F8FF]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#2C3E50] mb-4">Keunggulan Metal Dishcloths</h2>
+                <p class="text-lg text-[#708090] max-w-3xl mx-auto">Didesain khusus untuk memberikan pengalaman bersih-bersih yang lebih mudah, efektif, dan menyenangkan</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <div class="glass-card p-8 text-center">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Double Layer Ekstra Kuat</h3>
+                    <p class="text-[#708090]">Lapisan ganda membuatnya lebih awet dan tahan lama, tidak mudah rusak meski digunakan untuk menggosok permukaan keras.</p>
+                </div>
+                
+                <div class="glass-card p-8 text-center">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Lembut di Tangan</h3>
+                    <p class="text-[#708090]">Ketika terkena air dan busa, kain menjadi lembut sehingga tidak meninggalkan goresan pada peralatan dapur Anda.</p>
+                </div>
+                
+                <div class="glass-card p-8 text-center">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Bisa Dicuci Ulang</h3>
+                    <p class="text-[#708090]">Ramah lingkungan! Cukup cuci dengan sabun dan air, lalu gunakan kembali berkali-kali.</p>
+                </div>
+                
+                <div class="glass-card p-8 text-center">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Cepat Kering</h3>
+                    <p class="text-[#708090]">Struktur kawat memungkinkan kain cepat kering, mencegah tumbuhnya bakteri dan jamur.</p>
+                </div>
+                
+                <div class="glass-card p-8 text-center">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Serbaguna</h3>
+                    <p class="text-[#708090]">Tidak hanya untuk panci dan wajan, tetapi juga untuk membersihkan kompor, oven, meja dapur, dan berbagai permukaan lainnya.</p>
+                </div>
+                
+                <div class="glass-card p-8 text-center">
+                    <div class="feature-icon mx-auto">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Praktis & Portable</h3>
+                    <p class="text-[#708090]">Ringan dan mudah dilipat, membuatnya praktis dibawa kemana saja, bahkan saat bepergian.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-gradient-to-br from-[#B0E0E6] to-[#D3D3D3]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#2C3E50] mb-4">Lihat Kualitas Produk Kami</h2>
+                <p class="text-lg text-[#708090] max-w-3xl mx-auto">Desain premium dengan bahan berkualitas tinggi untuk hasil maksimal</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                <div class="gallery-item glass-card cursor-pointer" data-src="https://down-id.img.susercontent.com/file/id-11134207-7rasc-m0ec1pmguyhs5e.webp">
+                    <img src="https://down-id.img.susercontent.com/file/id-11134207-7rasc-m0ec1pmguyhs5e.webp" alt="Metal Dishcloths">
+                </div>
+                <div class="gallery-item glass-card cursor-pointer" data-src="https://down-id.img.susercontent.com/file/sg-11134201-7rd4v-m6qhle5yio0xb3.webp">
+                    <img src="https://down-id.img.susercontent.com/file/sg-11134201-7rd4v-m6qhle5yio0xb3.webp" alt="Metal Dishcloths">
+                </div>
+                <div class="gallery-item glass-card cursor-pointer" data-src="https://down-id.img.susercontent.com/file/sg-11134201-7rd5b-m6qhlehm093g90.webp">
+                    <img src="https://down-id.img.susercontent.com/file/sg-11134201-7rd5b-m6qhlehm093g90.webp" alt="Metal Dishcloths">
+                </div>
+                <div class="gallery-item glass-card cursor-pointer" data-src="https://down-id.img.susercontent.com/file/sg-11134201-7rd3v-m6qhlesfltuc40.webp">
+                    <img src="https://down-id.img.susercontent.com/file/sg-11134201-7rd3v-m6qhlesfltuc40.webp" alt="Metal Dishcloths">
+                </div>
+                <div class="gallery-item glass-card cursor-pointer" data-src="https://down-id.img.susercontent.com/file/sg-11134201-7rd4g-m6qhlf5r2c7o6e.webp">
+                    <img src="https://down-id.img.susercontent.com/file/sg-11134201-7rd4g-m6qhlf5r2c7o6e.webp" alt="Metal Dishcloths">
+                </div>
+                <div class="gallery-item glass-card cursor-pointer" data-src="https://down-id.img.susercontent.com/file/sg-11134201-7rd6f-m6qhlfk6fs7mc4.webp">
+                    <img src="https://down-id.img.susercontent.com/file/sg-11134201-7rd6f-m6qhlfk6fs7mc4.webp" alt="Metal Dishcloths">
+                </div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold text-center text-[#2C3E50] mb-8">Lihat Metal Dishcloths dalam Aksi!</h3>
+                <div class="video-container">
+                    <iframe src="https://down-tx-sg.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipo-ma2f6r3g3z306e.16000041747897291.mp4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-[#F0F8FF]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#2C3E50] mb-4">Apa Kata Pelanggan Kami</h2>
+                <p class="text-lg text-[#708090] max-w-3xl mx-auto">Ribuan Ibu Rumah Tangga Telah Merasakan Manfaatnya</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="testimonial-card glass-card p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="avatar mr-3">
+                            <img src="https://i.pinimg.com/736x/45/89/ee/4589ee26b6c8a842b71a5856a07ef2d0.jpg" alt="rinaazha">
+                        </div>
+                        <div>
+                            <h4 class="font-bold">rinaazha</h4>
+                            <div class="star-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-[#708090] mb-4">"Awalnya ragu, tapi ternyata bersihinnya <span class="highlight">maksimal</span>! Gak ninggalin goresan."</p>
+                    <div class="testimonial-media" data-src="https://down-id.img.susercontent.com/file/id-11134103-7ra0j-mcoqan591pb709.webp">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134103-7ra0j-mcoqan591pb709.webp" alt="Review rinaazha">
+                    </div>
+                </div>
+                
+                <div class="testimonial-card glass-card p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="avatar mr-3">
+                            <img src="https://i.pinimg.com/736x/d2/06/da/d206daa73004773fec6efc07fc6df3e4.jpg" alt="limazdhabella">
+                        </div>
+                        <div>
+                            <h4 class="font-bold">limazdhabella</h4>
+                            <div class="star-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-[#708090] mb-4">"<span class="highlight">Double layer</span>-nya bikin lebih awet dan tahan lama. Gak gampang kempes."</p>
+                    <div class="testimonial-media" data-src="https://down-id.img.susercontent.com/file/id-11134103-7ra0m-mcle37axot1zd4.webp">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134103-7ra0m-mcle37axot1zd4.webp" alt="Review limazdhabella">
+                    </div>
+                </div>
+                
+                <div class="testimonial-card glass-card p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="avatar mr-3">
+                            <img src="https://i.pinimg.com/736x/8e/8c/b1/8e8cb13ed2bc3c8c3f7f33dad1f73433.jpg" alt="aichandra">
+                        </div>
+                        <div>
+                            <h4 class="font-bold">aichandra</h4>
+                            <div class="star-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-[#708090] mb-4">"Bersihin panci gosong jadi jauh lebih gampang. <span class="highlight">Hemat tenaga & waktu</span>!"</p>
+                    <div class="testimonial-media" data-src="https://down-id.img.susercontent.com/file/id-11134103-7ra0h-mcsu8a4xtmvscc.webp">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134103-7ra0h-mcsu8a4xtmvscc.webp" alt="Review aichandra">
+                    </div>
+                </div>
+                
+                <div class="testimonial-card glass-card p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="avatar mr-3">
+                            <img src="https://i.pinimg.com/736x/26/59/a8/2659a8f5abcf3337a1b98e370efa375b.jpg" alt="oliviabela">
+                        </div>
+                        <div>
+                            <h4 class="font-bold">oliviabela</h4>
+                            <div class="star-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-[#708090] mb-4">"<span class="highlight">Serbaguna & tahan lama</span>! Bikin dapur kinclong."</p>
+                    <div class="testimonial-media" data-src="https://down-id.img.susercontent.com/file/id-11134103-7ra0r-mcnltsoqfw2g76.webp">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134103-7ra0r-mcnltsoqfw2g76.webp" alt="Review oliviabela">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-gradient-to-br from-[#708090] to-[#2C3E50]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Penawaran Spesial Hari Ini</h2>
+                <p class="text-lg text-[#D3D3D3] max-w-3xl mx-auto">Dapatkan diskon besar-besaran dengan pembelian paket</p>
+                
+                <div class="mt-8 inline-block">
+                    <div class="countdown-timer mb-8">
+                        <div class="countdown-box">
+                            <div class="countdown-number" id="hours">12</div>
+                            <div class="countdown-label">Jam</div>
+                        </div>
+                        <div class="countdown-box">
+                            <div class="countdown-number" id="minutes">45</div>
+                            <div class="countdown-label">Menit</div>
+                        </div>
+                        <div class="countdown-box">
+                            <div class="countdown-number" id="seconds">30</div>
+                            <div class="countdown-label">Detik</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="pricing-card glass-card p-8 text-center relative">
+                    <h3 class="text-2xl font-bold text-[#2C3E50] mb-4">Paket 10 Pcs</h3>
+                    <div class="flex justify-center items-baseline mb-6">
+                        <span class="text-4xl font-bold text-[#708090]">Rp 154.590</span>
+                    </div>
+                    <div class="text-[#708090] mb-6 line-through">Rp 309.180</div>
+                    <p class="text-[#708090] mb-8">Hemat Rp 154.590 (50%)</p>
+                    <ul class="mb-8 text-left space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>10 Pcs Metal Dishcloths</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Gratis Ongkir ke Seluruh Indonesia</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Garansi 30 Hari</span>
+                        </li>
+                    </ul>
+                    <a href="#order-form" class="bg-gradient-to-r from-[#708090] to-[#2C3E50] text-white font-bold py-3 px-6 rounded-full inline-block w-full">Pilih Paket Ini</a>
+                </div>
+                
+                <div class="pricing-card glass-card p-8 text-center relative border-4 border-[#FFD700] transform scale-105">
+                    <div class="absolute top-0 left-0 bg-[#FFD700] text-[#2C3E50] font-bold py-1 px-6 rounded-br-lg">
+                        POPULER
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#2C3E50] mb-4">BUY 20 GET 10 FREE</h3>
+                    <div class="flex justify-center items-baseline mb-6">
+                        <span class="text-4xl font-bold text-[#708090]">Rp 163.770</span>
+                    </div>
+                    <div class="text-[#708090] mb-6 line-through">Rp 327.540</div>
+                    <p class="text-[#708090] mb-8">Hemat Rp 163.770 (50%) + 10 Pcs Gratis</p>
+                    <ul class="mb-8 text-left space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>20 Pcs + 10 Pcs Gratis (Total 30 Pcs)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Gratis Ongkir Prioritas</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Garansi 60 Hari</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Bonus E-book Resep Masakan</span>
+                        </li>
+                    </ul>
+                    <a href="#order-form" class="bg-gradient-to-r from-[#FFD700] to-[#FFA500] text-[#2C3E50] font-bold py-3 px-6 rounded-full inline-block w-full">Pilih Paket Ini</a>
+                </div>
+                
+                <div class="pricing-card glass-card p-8 text-center relative">
+                    <h3 class="text-2xl font-bold text-[#2C3E50] mb-4">BUY 30 GET 20 FREE</h3>
+                    <div class="flex justify-center items-baseline mb-6">
+                        <span class="text-4xl font-bold text-[#708090]">Rp 172.950</span>
+                    </div>
+                    <div class="text-[#708090] mb-6 line-through">Rp 345.900</div>
+                    <p class="text-[#708090] mb-8">Hemat Rp 172.950 (50%) + 20 Pcs Gratis</p>
+                    <ul class="mb-8 text-left space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>30 Pcs + 20 Pcs Gratis (Total 50 Pcs)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Gratis Ongkir Express 1 Hari</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Garansi 90 Hari</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Bonus E-book + Sarung Tangan Premium</span>
+                        </li>
+                    </ul>
+                    <a href="#order-form" class="bg-gradient-to-r from-[#708090] to-[#2C3E50] text-white font-bold py-3 px-6 rounded-full inline-block w-full">Pilih Paket Ini</a>
+                </div>
+            </div>
+            
+            <div class="glass-card p-8 mt-12 max-w-4xl mx-auto">
+                <div class="flex flex-col md:flex-row items-center gap-6">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-shield-alt text-5xl text-[#708090]"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-white">Garansi Kepuasan 100%</h3>
+                        <p class="text-[#D3D3D3]">Jika Anda tidak puas dengan produk kami dalam 30 hari, kami akan mengembalikan uang Anda tanpa pertanyaan. Belanja dengan percaya diri!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order-form" class="py-20 bg-[#F0F8FF]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#2C3E50] mb-4">Pesan Sekarang</h2>
+                <p class="text-lg text-[#708090] max-w-3xl mx-auto">Isi formulir di bawah ini untuk mendapatkan Metal Dishcloths dengan harga spesial</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto glass-card p-8">
+                <!-- OrderOnline Embed Code -->
+                <div class="ooef">
+                    <form class="orderonline-embed-form" data-username="nava" data-product-slug="metal-dishcloths-double-layer" data-product-id="6891988e07ea596a980ce529" id="oo-embed-form-metal-dishcloths-double-layer-2589" data-origin="orderonline">
+                        <div class="ooef-loader"><style>.ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}@keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}@-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}.ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}.ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}.ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}@-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}@keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}</style><div aria-live="polite" role="status"><div>Loading...</div></div></div>
+                    </form>
+                </div>
+                <script>
+                    if (typeof xLogError != 'function') {
+                        var xLogError = function (error) {
+                            var req = new XMLHttpRequest();
+                            var payload = JSON.stringify({ url: document.location.href, line: error.line, stack: error.stack });
+                            var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+                            req.open('POST', 'https://api.orderonline.id/log', true);
+                            req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+                            req.send(params);
+                        };
+                    }
+                    try {
+                        if (typeof xEmbedScript != 'function') {
+                            var xEmbedScript = function () {
+                                !function(w, d, e, v, id, t, s) {
+                                    if (d.getElementById(id)) return;
+                                    t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                    s = d.getElementsByTagName(e)[0];
+                                    s.parentNode.insertBefore(t, s);
+                                }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+                            };
+                        }
+                        if (typeof xEmbedInit != 'function') {
+                            var xEmbedInit = function (w, n) {
+                                if (w.ooe) return;
+                                n = w.ooe = function() {
+                                    n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                                };
+                                if (!w._ooe) w._ooe = n;
+                                n.push = n;n.loaded = !0;n.version = '8.0.4';n.queue = [];
+                            };
+                        }
+                        xEmbedInit(window);
+                        ooe('setup', 'redirect', 'https://nava.orderonline.id');
+                        ooe('init', '5f119cd08dcbdb2737678706', '6891988e07ea596a980ce529', '6891988f07ea596a980ce52a', 'oo-embed-form-metal-dishcloths-double-layer-2589', {"mode":"page","action":"Klik untuk pemesanan","title":"Form Pemesanan","triggerPixel":true,"triggerGtm":true});
+                        if (!window.jQuery) {
+                            !function(w, d, e, v, id, t, s) {
+                                if (d.getElementById(id)) return;
+                                t = d.createElement(e);t.async = !0;t.src = v;t.id = id;
+                                t.addEventListener('load', xEmbedScript);
+                                s = d.getElementsByTagName(e)[0];
+                                s.parentNode.insertBefore(t, s);
+                            }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+                        } else {
+                            xEmbedScript();
+                        }
+                    } catch (e) {
+                        xLogError(e);
+                        throw e;
+                    }
+                </script>
+                <!-- End OrderOnline Embed Code -->
+            </div>
+            
+            <div class="glass-card p-8 mt-12 max-w-4xl mx-auto">
+                <div class="flex flex-col md:flex-row items-center gap-6">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-lock text-5xl text-[#708090]"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Pembayaran Aman & Terjamin</h3>
+                        <p>Kami menggunakan sistem pembayaran terenkripsi untuk melindungi data Anda. Pilih metode pembayaran yang Anda inginkan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-gradient-to-br from-[#B0E0E6] to-[#D3D3D3]">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#2C3E50] mb-4">Pertanyaan Umum</h2>
+                <p class="text-lg text-[#708090] max-w-3xl mx-auto">Temukan jawaban atas pertanyaan yang sering diajukan</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto space-y-6">
+                <div class="glass-card p-6">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i class="fas fa-question-circle text-[#708090] mr-3"></i>
+                        Apakah Metal Dishcloths aman untuk peralatan anti lengket?
+                    </h3>
+                    <p class="text-[#708090]">Ya, sepenuhnya aman! Ketika terkena air dan sabun, kain menjadi lembut sehingga tidak akan menggores atau merusak lapisan anti lengket pada peralatan masak Anda.</p>
+                </div>
+                
+                <div class="glass-card p-6">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i class="fas fa-question-circle text-[#708090] mr-3"></i>
+                        Berapa lama pengiriman ke daerah saya?
+                    </h3>
+                    <p class="text-[#708090]">Kami mengirimkan pesanan dari gudang di Jakarta. Pengiriman ke seluruh Indonesia memakan waktu 2-7 hari kerja tergantung lokasi Anda. Untuk pengiriman express (paket 50 pcs), pesanan akan tiba dalam 1-3 hari kerja.</p>
+                </div>
+                
+                <div class="glass-card p-6">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i class="fas fa-question-circle text-[#708090] mr-3"></i>
+                        Bagaimana cara perawatan Metal Dishcloths?
+                    </h3>
+                    <p class="text-[#708090]">Setelah digunakan, cukup bilas dengan air bersih dan sabun, lalu keringkan. Kain akan mengering dengan cepat karena strukturnya yang berpori. Anda bisa mencucinya dengan mesin cuci jika diperlukan.</p>
+                </div>
+                
+                <div class="glass-card p-6">
+                    <h3 class="text-xl font-bold mb-3 flex items-center">
+                        <i class="fas fa-question-circle text-[#708090] mr-3"></i>
+                        Apakah produk ini bisa digunakan untuk membersihkan selain peralatan dapur?
+                    </h3>
+                    <p class="text-[#708090]">Tentu! Metal Dishcloths sangat serbaguna. Anda bisa menggunakannya untuk membersihkan kompor, oven, meja dapur, keramik kamar mandi, hingga perabot logam lainnya. Sangat efektif untuk membersihkan kerak dan noda membandel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Social Proof Popup Logic
+        document.addEventListener('DOMContentLoaded', function() {
+            const customerNames = ["Vina", "Dina", "Kartika", "Lestari", "Putri", "Maya Sari", "Rani", "Permata", "Lestari F"];
+            const customerCities = ["Jakarta", "Surabaya", "Bandung", "Medan", "Bekasi", "Tangerang", "Depok", "Semarang"];
+            
+            function showSocialProof() {
+                const name = customerNames[Math.floor(Math.random() * customerNames.length)];
+                const city = customerCities[Math.floor(Math.random() * customerCities.length)];
+                const minutesAgo = Math.floor(Math.random() * 15) + 1;
+                
+                document.getElementById('socialProofText').textContent = `${name} dari ${city} baru saja memesan Metal Dishcloths (Double Layer)`;
+                document.getElementById('socialProofTime').textContent = `${minutesAgo} menit yang lalu`;
+                
+                const popup = document.getElementById('socialProofPopup');
+                popup.classList.remove('hidden');
+                
+                // Reset animation by removing and re-adding the class
+                popup.querySelector('.social-proof-popup').classList.remove('social-proof-popup');
+                void popup.querySelector('.social-proof-popup').offsetWidth;
+                popup.querySelector('.social-proof-popup').classList.add('social-proof-popup');
+                
+                // Set timeout for next popup
+                setTimeout(showSocialProof, 10000);
+            }
+            
+            // Initial delay before first popup
+            setTimeout(showSocialProof, 5000);
+            
+            // Lightbox Functionality
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const closeLightbox = document.querySelector('.close-lightbox');
+            
+            // Gallery lightbox
+            document.querySelectorAll('.gallery-item').forEach(item => {
+                item.addEventListener('click', function() {
+                    lightbox.style.display = 'flex';
+                    lightboxImg.src = this.getAttribute('data-src');
+                });
+            });
+            
+            // Testimonial media lightbox
+            document.querySelectorAll('.testimonial-media').forEach(media => {
+                media.addEventListener('click', function() {
+                    lightbox.style.display = 'flex';
+                    lightboxImg.src = this.getAttribute('data-src');
+                });
+            });
+            
+            // Close lightbox
+            closeLightbox.addEventListener('click', function() {
+                lightbox.style.display = 'none';
+            });
+            
+            lightbox.addEventListener('click', function(e) {
+                if (e.target === lightbox) {
+                    lightbox.style.display = 'none';
+                }
+            });
+            
+            // Countdown Timer
+            function updateCountdown() {
+                const hoursElement = document.getElementById('hours');
+                const minutesElement = document.getElementById('minutes');
+                const secondsElement = document.getElementById('seconds');
+                
+                let hours = parseInt(hoursElement.textContent);
+                let minutes = parseInt(minutesElement.textContent);
+                let seconds = parseInt(secondsElement.textContent);
+                
+                seconds--;
+                
+                if (seconds < 0) {
+                    seconds = 59;
+                    minutes--;
+                    
+                    if (minutes < 0) {
+                        minutes = 59;
+                        hours--;
+                        
+                        if (hours < 0) {
+                            hours = 23;
+                        }
+                    }
+                }
+                
+                hoursElement.textContent = hours.toString().padStart(2, '0');
+                minutesElement.textContent = minutes.toString().padStart(2, '0');
+                secondsElement.textContent = seconds.toString().padStart(2, '0');
+            }
+            
+            setInterval(updateCountdown, 1000);
+        });
+    </script>
+</body>
+</html>
